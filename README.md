@@ -2,11 +2,11 @@
 
 Dar parkurlarda, süreye karşı oynanan bir araba sürme ve manevra oyunu. Dubaya değersen bölüm biter. Windows için, ücretsiz. Tanıtım: https://ysahin.com.tr/projeler/duba-payi/
 
-Bu depoda yalnızca oyunun kendisi var, kaynak dosyaları kapalıdır. Oyun geliştirme aşamasında (0.1).
+Bu depoda yalnızca oyunun kendisi var, kaynak dosyaları kapalıdır. Oyun geliştirme aşamasında (0.4).
 
 ## Kurulum
 
-`DubaPayi-v0.1-windows.zip` dosyasını bir klasöre çıkar, `Duba Payı.exe` dosyasını aç. Eksik bir Windows bileşeni varsa oyun kurmayı önerir. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir. 64 bit Windows 10 ya da 11 ve DirectX 12 destekli bir ekran kartı gerekir.
+`DubaPayi-v0.4-windows.zip` dosyasını bir klasöre çıkar, `Duba Payı.exe` dosyasını aç. Eksik bir Windows bileşeni varsa oyun kurmayı önerir. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir. 64 bit Windows 10 ya da 11 ve DirectX 12 destekli bir ekran kartı gerekir.
 
 ## Gizlilik
 
